@@ -1,0 +1,1 @@
+{"ts": "2026-11-20 09:18:00", "changed": [], "added": [], "removed": [], "compile_ok": true, "smoke_ok": true, "smoke": "day=1 hp=100 enemies=10", "git": ["?? .gitignore", "?? .python-version", "?? README.md", "?? docs/", "?? highscore.json", "?? monitor/", "?? pyproject.toml", "?? src/", "?? uv.lock"]}
