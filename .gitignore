@@ -8,3 +8,27 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Added by projects_production consolidation
+.env
+.env.*
+*secrets*.yaml
+.venv/
+venv/
+.venv-*/
+node_modules/
+dist-electron/
+.build/
+.next/
+.svelte-kit/
+*.dist/
+*.build/
+*.onefile-build/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.csv
+.DS_Store
+.pytest_cache/
+*.pyc
